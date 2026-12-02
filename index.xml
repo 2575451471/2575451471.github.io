@@ -6,11 +6,17 @@
       <description>最近的10条笔记 on shenle_blogs</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>About</title>
+    <link>https://2575451471.github.io/about</link>
+    <guid>https://2575451471.github.io/about</guid>
+    <description><![CDATA[ About / 个人学术主页 Name / 姓名: Shen Le (shenle) Email / 邮箱: 2575451471@qq.com Affiliation / 单位: Hunan University (湖南大学) Status / 身份: First-year Master’s student (研一) Homepage: 2575451471.github.io/ GitHub: github.com/2575451471 Blog: www.cnblogs.com/shenleblog/. ]]></description>
+    <pubDate>Wed, 02 Dec 2026 12:47:49 GMT</pubDate>
+  </item><item>
     <title>index</title>
     <link>https://2575451471.github.io/</link>
     <guid>https://2575451471.github.io/</guid>
-    <description><![CDATA[ 欢迎来到 shenle_blogs 这是我的博客主页。 . ]]></description>
-    <pubDate>Wed, 06 May 2026 12:13:49 GMT</pubDate>
+    <description><![CDATA[ Shen Le (shenle) Email: 2575451471@qq.com Affiliation: Hunan University (湖南大学) · First-year Master’s student (研一) Academic profile: About 欢迎来到 shenle_blogs 这是我的博客主页。 . ]]></description>
+    <pubDate>Wed, 02 Dec 2026 12:47:49 GMT</pubDate>
   </item><item>
     <title>proteus_snake_pswd小记</title>
     <link>https://2575451471.github.io/%E4%BB%A3%E7%A0%81%E5%B0%8F%E8%AE%B0/proteus_snake_pswd%E5%B0%8F%E8%AE%B0</link>
@@ -59,12 +65,6 @@
     <guid>https://2575451471.github.io/%E4%BB%A3%E7%A0%81%E5%B0%8F%E8%AE%B0/%E6%95%B0%E7%94%B5%E4%BA%A4%E9%80%9A%E4%BF%A1%E5%8F%B7%E7%81%AF_proteus</guid>
     <description><![CDATA[  - - -)) 设计任务 1）控制器采用1Hz信号信号作为时钟信号； 2）控制器具有异步复位端，复位时系统复位到00； 3）十字路口在SN方向和EW方向各有红、绿、黄三盏灯。 设SN方向、EW方向红、绿、黄三盏灯按序亮一个周期需要40s。 SN直行方向：绿灯亮（17秒）→黄灯亮（3秒）→红灯亮20秒， EW方向：红灯亮（20秒）→绿灯亮（17秒）→黄灯亮（3秒）， 4）当通行灯、禁行灯亮的最后9秒，采用一位数码管倒计时显示时间 5）黄灯闪烁亮3秒。 1. ]]></description>
     <pubDate>Tue, 02 Dec 2025 16:09:00 GMT</pubDate>
-  </item><item>
-    <title>hexo配置小记</title>
-    <link>https://2575451471.github.io/%E4%BB%A3%E7%A0%81%E5%B0%8F%E8%AE%B0/hexo%E9%85%8D%E7%BD%AE%E5%B0%8F%E8%AE%B0</link>
-    <guid>https://2575451471.github.io/%E4%BB%A3%E7%A0%81%E5%B0%8F%E8%AE%B0/hexo%E9%85%8D%E7%BD%AE%E5%B0%8F%E8%AE%B0</guid>
-    <description><![CDATA[  --- title: &quot;hexo配置小记&quot; date: &quot;2025-02-15 05:56:44&quot; tags: &quot;小记&quot; hidden: false top: false layout: post 流程 安装nodejs、npm (安装nodejs会自动安装npm) nodjs安装地址 winget install --id OpenJS.NodeJS -e --source winget --location &quot;E:\apps\Nodejs&quot; #命令行安装 node -v # 查看nodejs版本 npm -v... ]]></description>
-    <pubDate>Fri, 14 Feb 2025 21:56:00 GMT</pubDate>
   </item>
     </channel>
   </rss>
